@@ -37,10 +37,10 @@ LabVIEW-Digital-Clock/
 ## 3. Role Modules & Branch Mapping
 | Role | Git Branch | LabVIEW SubVIs | Report Section |
 | :--- | :--- | :--- | :--- |
-| **Member 1** | `member1-counters` | `JK_FF.vi`, `Mod10_Counter.vi`, `Mod6_Counter.vi` | Section 2: Flip-Flops & Base Counters |
-| **Member 2** | `member2-control` | `Time_Cascade.vi`, `PIPO_Register.vi` | Section 3: Time Cascading, Control & Lap |
-| **Member 3** | `member3-display` | `BCD_to_7Seg_NOR.vi` + 7-Segment LED Cluster | Section 4: All-NOR Decoder & Zero Suppression |
-| **Member 4** | `member4-main` | `MUX_8to1.vi`, `Decoder_3to8.vi`, `Main_Clock_Stopwatch.vi` | Section 1 & 5: Multiplexing & System Integration |
+| **YUSUF ABOZHW** | `member1-counters` | `JK_FF.vi`, `Mod10_Counter.vi`, `Mod6_Counter.vi` | Section 2: Flip-Flops & Base Counters |
+| **NOUR ALDIN MOHAMED** | `member2-control` | `Time_Cascade.vi`, `PIPO_Register.vi` | Section 3: Time Cascading, Control & Lap |
+| **MOHAMED SOLIMAN** | `member3-display` | `BCD_to_7Seg_NOR.vi` + 7-Segment LED Cluster | Section 4: All-NOR Decoder & Zero Suppression |
+| **YOUSSEF ABDALLATIF** | `member4-main` | `MUX_8to1.vi`, `Decoder_3to8.vi`, `Main_Clock_Stopwatch.vi` | Section 1 & 5: Multiplexing & System Integration |
 
 ---
 

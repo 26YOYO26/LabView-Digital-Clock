@@ -35,7 +35,7 @@ LabVIEW-Digital-Clock/
 ---
 
 ## 3. Role Modules & Branch Mapping
-| Role | Git Branch | LabVIEW SubVIs | Report Section |
+| Name | Git Branch | LabVIEW SubVIs | Report Section |
 | :--- | :--- | :--- | :--- |
 | **YUSUF ABOZHW** | `member1-counters` | `JK_FF.vi`, `Mod10_Counter.vi`, `Mod6_Counter.vi` | Section 2: Flip-Flops & Base Counters |
 | **NOUR ALDIN MOHAMED** | `member2-control` | `Time_Cascade.vi`, `PIPO_Register.vi` | Section 3: Time Cascading, Control & Lap |

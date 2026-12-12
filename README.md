@@ -66,12 +66,12 @@ flowchart LR
 
 > **One owner per VI. One branch per member.**
 
-| | Member | Branch | SubVIs | Report |
+| | Member | Branch | SubVIs | Report Section |
 |---|---|---|---|---|
-| 🟦 | **Yusuf Abozhw** | `member1-counters` | `JK_FF.vi` · `Mod10_Counter.vi` · `Mod6_Counter.vi` · `Clock_Gen.vi` | Section 2 |
-| 🟩 | **Nour Eldeen Mohamed** | `member2-control` | `Time_Cascade.vi` · `PIPO_Register.vi` | Section 3 |
-| 🟥 | **Soliman** | `member3-display` | `BCD_to_7Seg_NOR.vi` · `Decoder_3to8.vi` · `Display_Panel.vi` | Section 4 |
-| 🟨 | **Yusuf Abdallatif** | `member4-main` | `MUX_8to1.vi` (4 instances) · `Main_Clock_Stopwatch.vi` | Sections 1 & 5 |
+| 🟦 | **Yusuf Abozhw** | `member1-counters` | `JK_FF.vi` · `Mod10_Counter.vi` · `Mod6_Counter.vi` · `Clock_Gen.vi` | **Section 2:** Flip-Flops, Counters & Clock Generation |
+| 🟩 | **Nour Eldeen Mohamed** | `member2-control` | `Time_Cascade.vi` · `PIPO_Register.vi` | **Section 3:** Time Cascading, Control Logic & Lap Register |
+| 🟥 | **Mohamed Soliman** | `member3-display` | `BCD_to_7Seg_NOR.vi` · `Decoder_3to8.vi` · `Display_Panel.vi` | **Section 4:** All-NOR 7-Segment Decoder & Display Panel |
+| 🟨 | **Yusuf Abdallatif** | `member4-main` | `MUX_8to1.vi` (4 instances) · `Main_Clock_Stopwatch.vi` | **Sections 1 & 5:** System Overview, Multiplexing & Integration |
 
 ---
 

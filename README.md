@@ -66,12 +66,12 @@ flowchart LR
 
 > **One owner per VI. One branch per member.**
 
-| | Member | ID | Branch | SubVIs | Report |
+| | Member | Branch | SubVIs | Report |
 |---|---|---|---|---|---|
-| 🟦 | **Yusuf Abozhw** | 24010880 | `member1-counters` | `JK_FF.vi` · `Mod10_Counter.vi` · `Mod6_Counter.vi` · `Clock_Gen.vi` | Section 2 |
-| 🟩 | **Nour** | 24010792 | `member2-control` | `Time_Cascade.vi` · `PIPO_Register.vi` | Section 3 |
-| 🟥 | **Soliman** | 24010613 | `member3-display` | `BCD_to_7Seg_NOR.vi` · `Decoder_3to8.vi` · `Display_Panel.vi` | Section 4 |
-| 🟨 | **Yusuf Abdallatif** | 24010853 | `member4-main` | `MUX_8to1.vi` (4 instances) · `Main_Clock_Stopwatch.vi` | Sections 1 & 5 |
+| 🟦 | **Yusuf Abozhw** | `member1-counters` | `JK_FF.vi` · `Mod10_Counter.vi` · `Mod6_Counter.vi` · `Clock_Gen.vi` | Section 2 |
+| 🟩 | **Nour** | `member2-control` | `Time_Cascade.vi` · `PIPO_Register.vi` | Section 3 |
+| 🟥 | **Soliman** | `member3-display` | `BCD_to_7Seg_NOR.vi` · `Decoder_3to8.vi` · `Display_Panel.vi` | Section 4 |
+| 🟨 | **Yusuf Abdallatif** | `member4-main` | `MUX_8to1.vi` (4 instances) · `Main_Clock_Stopwatch.vi` | Sections 1 & 5 |
 
 ---
 
